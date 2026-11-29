@@ -7,10 +7,10 @@ declare_plugin("Victor K2 AI Tanker", {
 	displayName    = _("Handley Page Victor K2 (AI)"),
 	shortName      = "Victor K2",
 	fileMenuName   = _("Victor K2"),
-	version        = "1.0.1",
+	version        = "1.1.0",
 	state          = "installed",
 	developerName  = "sirgareth85",
-	info           = _("AI-only Handley Page Victor K2 two-point (wing pods) probe-and-drogue tanker."),
+	info           = _("AI-only Handley Page Victor K2 two-point (wing pods) probe-and-drogue tanker, with the real hose or ED's long hose."),
 })
 
 mount_vfs_model_path   (current_mod_path .. "/Shapes")

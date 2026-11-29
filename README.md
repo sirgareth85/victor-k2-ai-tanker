@@ -41,7 +41,10 @@ new one.
 ## Using it in a mission
 
 1. In the Mission Editor, add an aircraft group and choose the **Victor K2** (task **Refueling**). It's
-   listed with the tankers.
+   listed with the tankers. There are two versions:
+   - **Victor K2**: the real Mk 20B hose, about 18 m.
+   - **Victor K2 (Long Hose)**: ED's standard 25.7 m hose, as on the KC-130 and KC-135MPRS. The baskets trail
+     about 7.5 m further back, as receivers used to ED's tankers expect.
 2. Give it an **Orbit** or a route at your chosen refuelling height and speed, with a **Tanker** task.
 3. Optional: add an **Activate Beacon** (TACAN) action so receivers can find it, and set its radio
    frequency (default 251.000 AM).

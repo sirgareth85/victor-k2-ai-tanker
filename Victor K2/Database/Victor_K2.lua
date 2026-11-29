@@ -275,4 +275,25 @@ local VICTOR_K2 = {
 	},
 }
 
+local function copy_table(t)
+	if type(t) ~= "table" then return t end
+	local c = {}
+	for k, v in pairs(t) do c[k] = copy_table(v) end
+	return c
+end
+
+local VICTOR_K2_LH = copy_table(VICTOR_K2)
+VICTOR_K2_LH.Name        = "Victor_K2_LH"
+VICTOR_K2_LH.DisplayName = _("Victor K2 (Long Hose)")
+VICTOR_K2_LH.Shape       = "Victor_K2_LH"
+VICTOR_K2_LH.shape_table_data[1].file     = "Victor_K2_LH"
+VICTOR_K2_LH.shape_table_data[1].username = "Victor_K2_LH"
+VICTOR_K2_LH.shape_table_data[1].desrt    = "Victor_K2_LH_destr"
+VICTOR_K2_LH.shape_table_data[2].name     = "Victor_K2_LH_destr"
+VICTOR_K2_LH.refueling_points = {
+	[1] = { pos = { -32.20, -7.44, -12.84 }, clientType = 3 },
+	[2] = { pos = { -32.20, -7.44,  12.84 }, clientType = 3 },
+}
+
 add_aircraft(VICTOR_K2)
+add_aircraft(VICTOR_K2_LH)

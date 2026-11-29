@@ -1,0 +1,8 @@
+-- Victor K2 (Long Hose): the same aircraft with ED's 25.71 m hose (tools/export_edm.py
+-- --long-hose). It shares the collision model and damage cells with Victor_K2.
+model = {
+	lods = {
+		{"Victor_K2_LH.edm", 100000.0};
+	};
+	collision_shell = "Victor_K2-collision.edm";
+}
