@@ -1,0 +1,4 @@
+* text=auto
+*.lua text eol=crlf
+*.edm binary
+*.dds binary

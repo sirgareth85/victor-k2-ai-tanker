@@ -1,0 +1,8 @@
+-- Same layout as ED's kc-135MPRS.lods: the unit's Shape name ("Victor_K2") resolves to this
+-- file, which lists the visual model and the collision model holding the damage cells.
+model = {
+	lods = {
+		{"Victor_K2.edm", 100000.0};
+	};
+	collision_shell = "Victor_K2-collision.edm";
+}
